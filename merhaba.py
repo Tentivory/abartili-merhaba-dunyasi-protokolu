@@ -35,4 +35,4 @@ if __name__ == "__main__":
     if kozmik_onay_al():
         merhaba_de()
     print("\nProtokol tamamlandı. Evren hâlâ yerinde.")
-    # Gizli not: [BASE64: ZW1vamkgc2lzdGVtaSBlbiBpeWkgc2lzdGVtaWRpciBhbWEgdGVzaWxlcmkgZ2VyZWtzZWlu]  (decode etmeyin)
+    # Gizli kayyum notu: [B64:S2F5eXVtIGJ1IGhlc2FwaSBldmVuc2VsIHlhcmF0bWEgZ3JldGVrc2luLg==]  (saklı kalsın)
